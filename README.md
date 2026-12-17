@@ -1,4 +1,4 @@
-# Hi, I'm Sean 👋
+# Hi, I'm Sean 🦭
 
 I'm a Software Engineering student at **McGill University** (Co-op, class of 2029) based in Montreal.
 
@@ -14,11 +14,11 @@ I just finished a co-op as a **Digital Transformation Intern at Bombardier**, wh
 
 ## 📂 Projects
 
-**[Real-Time Chat App](https://github.com/Seanzini19/REPO-NAME)**
+**[Real-Time Chat App](https://github.com/Seanzini19/iMessage)**
 A full-stack messaging app with real-time messaging, online status, login and media sharing.
 *React, Node.js, Express, MongoDB, Socket.io, Tailwind CSS*
 
-**[Stridewise](https://github.com/Seanzini19/REPO-NAME)**
+**[Stridewise](https://github.com/raphaelvermeil/stridewise)**
 A running form tracker built during a hackathon. It uses computer vision to analyze how you run and give you feedback through a website.
 
 ## 💼 Experience
